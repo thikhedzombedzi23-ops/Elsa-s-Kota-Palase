@@ -2,6 +2,7 @@
 var STORE_NAME = "Elsa's Kota Palace";
 var WHATSAPP_NUMBER = "27713765397"; 
 var CURRENCY = "R";
+var ORDERS_URL = "https://script.google.com/macros/s/AKfycbyzXeJmWCfSk1BqSxKmHXlYvAS8HKrxL3ZWBi8Yiw1GZv7nIA0ekG3kRIhSc_yj6Eg9RA/exec";
 
 // 1) PRODUCTS FROM GOOGLE SHEET
 var SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQcbVrT2Cj4cQoaguc7RSqzxXHv-i3spShbY4zZBcNeFD3DLQOmm2lY9iksaHC-zh3qDNx8I7mWlT8h/pub?gid=1407953330&single=true&output=csv";
