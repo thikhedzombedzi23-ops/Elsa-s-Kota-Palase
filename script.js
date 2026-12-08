@@ -1,6 +1,6 @@
 
 var STORE_NAME = "Elsa's Kota Palace";
-var WHATSAPP_NUMBER = "27713765397"; 
+var WHATSAPP_NUMBER = "27774422100"; 
 var CURRENCY = "R";
 var ORDERS_URL = "https://script.google.com/macros/s/AKfycbyzXeJmWCfSk1BqSxKmHXlYvAS8HKrxL3ZWBi8Yiw1GZv7nIA0ekG3kRIhSc_yj6Eg9RA/exec";
 
